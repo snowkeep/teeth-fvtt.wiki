@@ -4,13 +4,15 @@ Welcome to the teeth-fvtt wiki!
 
 This is a top of my head list.  Will be added  to.
 
-- [ ] update systems path
+- [X] update systems path
+- [X] update namespace to TEETH
 - [ ] scoundrels -> hunters
+  - [ ] trauma -> erratic behaviour  
   - [ ] mutations pack
 - [ ] crew -> outfit
 - [ ] add wilderness rolls
 - [ ] convert compendium packs
    - [ ] items
    - [ ] abilities
-   - [ ] trauma -> erratic behaviour
+
 
