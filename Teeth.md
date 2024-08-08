@@ -27,4 +27,8 @@ This is a top of my head list.  Will be added  to.
    - [X] NPCs
 - [ ] update css/layout to look like Teeth playbooks
 
+Long Term
+- [ ] start over from bitd-fvtt and make a generic FitD system
+- [ ] implement teeth as a module over fitd-fvtt
+
 
