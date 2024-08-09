@@ -7,13 +7,13 @@ This is a top of my head list.  Will be added  to.
 - [X] update systems path
 - [X] update namespace to TEETH
 - [ ] scoundrels -> hunters
-  - [ ] trauma -> erratic behaviour  
+  - [X] trauma -> erratic behaviour  
   - [X] load playbook NPCs & show
   - [X] load playbook items & show
   - [X] mutations pack
   - [X] corruption and mutations
   - [X] selectable playbooks
-  - [ ] ability to remove mutations
+  - [X] ability to remove mutations
   - [ ] check mutations length before adding
   - [ ] harm -> injury
   - [ ] update experience doc
