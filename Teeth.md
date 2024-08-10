@@ -20,12 +20,19 @@ This is a top of my head list.  Will be added  to.
   - [X] special abilities
   - [ ] bug in Background setting (odd edits OK, even may be problematic)
 - [ ] crew -> outfit
-  - [ ] boons
+  - [ ] upgrades -> purchases
+  - [ ] claims -> boons
+  - [ ] add agenda
 - [ ] add wilderness rolls
 - [ ] convert compendium packs
    - [X] items
-   - [ ] abilities
+   - [X] abilities
    - [X] NPCs
+   - [X] hunters (scoundrels)
+   - [ ] factions
+   - [ ] outfits (crews)
+   - [ ] purchases (upgrades)
+   - [ ] boons (claims)
 - [ ] update css/layout to look like Teeth playbooks
 - [ ] update rules in en.json
 
