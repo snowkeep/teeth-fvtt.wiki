@@ -6,7 +6,7 @@ This is a top of my head list.  Will be added  to.
 
 - [X] update systems path
 - [X] update namespace to TEETH
-- [ ] scoundrels -> hunters
+- [X] scoundrels -> hunters
   - [X] trauma -> erratic behaviour  
   - [X] load playbook NPCs & show
   - [X] load playbook items & show
@@ -15,9 +15,10 @@ This is a top of my head list.  Will be added  to.
   - [X] selectable playbooks
   - [X] ability to remove mutations
   - [ ] check mutations length before adding
-  - [ ] harm -> injury
-  - [ ] update experience doc
-  - [ ] special abilities
+  - [X] harm -> injury
+  - [X] update experience doc
+  - [X] special abilities
+  - [ ] bug in Background setting (odd edits OK, even may be problematic)
 - [ ] crew -> outfit
   - [ ] boons
 - [ ] add wilderness rolls
@@ -26,6 +27,7 @@ This is a top of my head list.  Will be added  to.
    - [ ] abilities
    - [X] NPCs
 - [ ] update css/layout to look like Teeth playbooks
+- [ ] update rules in en.json
 
 Long Term
 - [ ] start over from bitd-fvtt and make a generic FitD system
