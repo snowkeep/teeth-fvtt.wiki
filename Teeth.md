@@ -20,9 +20,10 @@ This is a top of my head list.  Will be added  to.
   - [X] special abilities
   - [ ] bug in Background setting (odd edits OK, even may be problematic)
 - [ ] crew -> outfit
-  - [ ] upgrades -> purchases
-  - [ ] claims -> boons
+  - [X] upgrades -> purchases
+  - [X] claims -> boons
   - [ ] add agenda
+  - [ ] add outfit stash
 - [ ] add wilderness rolls
 - [ ] convert compendium packs
    - [X] items
@@ -31,8 +32,8 @@ This is a top of my head list.  Will be added  to.
    - [X] hunters (scoundrels)
    - [ ] factions
    - [ ] outfits (crews)
-   - [ ] purchases (upgrades)
-   - [ ] boons (claims)
+   - [X] purchases (upgrades)
+   - [X] boons (claims)
 - [ ] update css/layout to look like Teeth playbooks
 - [ ] update rules in en.json
 
