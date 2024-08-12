@@ -24,8 +24,8 @@ This is a top of my head list.  Will be added  to.
   - [X] claims -> boons
   - [X] add agenda
   - [X] add outfit stash
-  - [X] sort boons by tier
-  - [X] filter boons by tier (agenda.mod(4))
+  - [ ] sort boons by tier
+  - [ ] filter boons by tier (agenda.mod(4))
 - [ ] add wilderness rolls
 - [ ] convert compendium packs
    - [X] items
