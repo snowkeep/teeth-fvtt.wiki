@@ -19,11 +19,13 @@ This is a top of my head list.  Will be added  to.
   - [X] update experience doc
   - [X] special abilities
   - [ ] bug in Background setting (odd edits OK, even may be problematic)
-- [ ] crew -> outfit
+- [X] crew -> outfit
   - [X] upgrades -> purchases
   - [X] claims -> boons
-  - [ ] add agenda
-  - [ ] add outfit stash
+  - [X] add agenda
+  - [X] add outfit stash
+  - [X] sort boons by tier
+  - [X] filter boons by tier (agenda.mod(4))
 - [ ] add wilderness rolls
 - [ ] convert compendium packs
    - [X] items
@@ -31,7 +33,7 @@ This is a top of my head list.  Will be added  to.
    - [X] NPCs
    - [X] hunters (scoundrels)
    - [ ] factions
-   - [ ] outfits (crews)
+   - [X] outfits (crews)
    - [X] purchases (upgrades)
    - [X] boons (claims)
 - [ ] update css/layout to look like Teeth playbooks
