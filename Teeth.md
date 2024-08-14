@@ -2,7 +2,6 @@ Welcome to the teeth-fvtt wiki!
 
 ## Todo
 
-
 - [X] update systems path
 - [X] update namespace to TEETH
 - [X] scoundrels -> hunters
@@ -23,8 +22,9 @@ Welcome to the teeth-fvtt wiki!
   - [X] claims -> boons
   - [X] add agenda
   - [X] add outfit stash
+  - [ ] calculate tier from agenda (.mod(4))
   - [ ] sort boons by tier
-  - [ ] filter boons by tier (agenda.mod(4))
+  - [ ] filter boons by tier
 - [ ] add wilderness rolls
   - [ ] roll on landscape table
   - [ ] roll on appropriate weather table
@@ -42,9 +42,11 @@ Welcome to the teeth-fvtt wiki!
 - [X] update rules in en.json
 - [ ] add landscape roll table to compendium
 - [ ] add weather roll tables to compendium
+- [ ] faction tracking (Outfit sheet?)
+- [ ] season clock (Outfit sheet?)
 
 Long Term
 - [ ] start over from bitd-fvtt and make a generic FitD system
 - [ ] implement teeth as a module over fitd-fvtt
-
+- [ ] implement modules for zines & Dawn of the Hog Lord
 
