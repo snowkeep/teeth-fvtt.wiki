@@ -2,7 +2,6 @@ Welcome to the teeth-fvtt wiki!
 
 ## Todo
 
-This is a top of my head list.  Will be added  to.
 
 - [X] update systems path
 - [X] update namespace to TEETH
@@ -27,6 +26,9 @@ This is a top of my head list.  Will be added  to.
   - [ ] sort boons by tier
   - [ ] filter boons by tier (agenda.mod(4))
 - [ ] add wilderness rolls
+  - [ ] roll on landscape table
+  - [ ] roll on appropriate weather table
+- [ ] update engagement rolls to TEETH information phase result
 - [ ] convert compendium packs
    - [X] items
    - [X] abilities
@@ -37,7 +39,9 @@ This is a top of my head list.  Will be added  to.
    - [X] purchases (upgrades)
    - [X] boons (claims)
 - [ ] update css/layout to look like Teeth playbooks
-- [ ] update rules in en.json
+- [X] update rules in en.json
+- [ ] add landscape roll table to compendium
+- [ ] add weather roll tables to compendium
 
 Long Term
 - [ ] start over from bitd-fvtt and make a generic FitD system
