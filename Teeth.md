@@ -25,10 +25,10 @@ Welcome to the teeth-fvtt wiki!
   - [ ] calculate tier from agenda (.mod(4))
   - [ ] sort boons by tier
   - [ ] filter boons by tier
-- [ ] add wilderness rolls
+- [X] add wilderness rolls
   - [ ] roll on landscape table
   - [ ] roll on appropriate weather table
-- [ ] update engagement rolls to TEETH information phase result
+- [X] update engagement rolls to TEETH information phase result
 - [ ] convert compendium packs
    - [X] items
    - [X] abilities
@@ -43,7 +43,9 @@ Welcome to the teeth-fvtt wiki!
 - [ ] add landscape roll table to compendium
 - [ ] add weather roll tables to compendium
 - [ ] faction tracking (Outfit sheet?)
+- [ ] track the season
 - [ ] season clock (Outfit sheet?)
+
 
 Long Term
 - [ ] start over from bitd-fvtt and make a generic FitD system
