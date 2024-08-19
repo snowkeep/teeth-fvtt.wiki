@@ -22,9 +22,9 @@ Welcome to the teeth-fvtt wiki!
   - [X] claims -> boons
   - [X] add agenda
   - [X] add outfit stash
-  - [ ] calculate tier from agenda (.mod(4))
-  - [ ] sort boons by tier
-  - [ ] filter boons by tier
+  - [X] calculate tier from agenda (floor(agenda/4))
+  - [X] sort boons by tier
+  - [X] filter boons by tier
 - [X] add wilderness rolls
   - [ ] roll on landscape table
   - [ ] roll on appropriate weather table
